@@ -24,7 +24,8 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site
-          cp index.html oferta.html styles.css "images (4).jpg" _site/
+          cp index.html oferta.html styles.css "images (4).jpg" "2b4899fb-2771-4cbc-b96e-542cad59f7ef.png" _site/
+          test -s "_site/2b4899fb-2771-4cbc-b96e-542cad59f7ef.png"
           test -s "_site/images (4).jpg"
           touch _site/.nojekyll
           grep -q 'content="header-fix-4"' _site/index.html
