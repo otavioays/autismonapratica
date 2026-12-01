@@ -199,6 +199,13 @@ body{font-size:17px;padding-bottom:66px}
 .section-cta .tiny{margin-top:12px}
 .bonuses{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
 @media(max-width:760px){.content-row{padding-block:24px}.content-row .chapter-details{grid-column:2}.chapter-details ul{font-size:15px}.section-cta .pill{width:100%}.bonuses{grid-template-columns:1fr}}
+
+/* Capa ilustrada: substitui integralmente o mockup anterior. */
+.mockup.cover-art{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;min-height:0;margin:0;padding:0;isolation:isolate}
+.mockup.cover-art::before{display:none}
+.product-cover{display:block;width:min(100%,440px);height:auto;object-fit:contain;filter:drop-shadow(9px 16px 18px rgba(20,55,42,.13));margin:0 auto}
+.mockup.cover-art figcaption{position:static;text-align:center;font-size:12px;line-height:1.5}
+@media(max-width:760px){.mockup.cover-art{margin:0 0 8px;min-height:0;gap:8px}.product-cover{width:min(82%,340px)}.mockup.cover-art figcaption{font-size:11px}}
 </style>
 </head>
 <body>
@@ -218,11 +225,9 @@ body{font-size:17px;padding-bottom:66px}
 <ul class="points"><li><strong>Momentos de sobrecarga:</strong> o que observar e quais possibilidades de apoio considerar.</li><li><strong>Rotina e comunicação:</strong> como explorar recursos visuais, escolhas e preparação para mudanças.</li><li><strong>Alimentação, sono e escola:</strong> como organizar dúvidas, observações e adaptações para discutir com a rede de apoio.</li></ul>
 <a href="#conteudo" class="pill">Descobrir tudo o que está no guia <span class="arr" aria-hidden="true">↗</span></a>
 <p class="tiny">Preço proposto para lançamento. Material educacional em desenvolvimento; compra ainda indisponível.</p></div>
-<figure class="mockup" aria-label="Representação conceitual da capa do guia e dos recursos">
-<span class="mockup-note" aria-hidden="true">um mapa para o cotidiano ↴</span>
-<div class="book"><span class="book-kicker">Autismo na Prática / 01</span><div class="book-title">Descomplicando<br>o autismo.</div><div class="book-symbol" aria-hidden="true"><span>O</span><span>C</span><span>A</span></div><div class="book-foot">Observar. Compreender. Adaptar.<br>Guia prático de apoio cotidiano.</div></div>
-<div class="cards-stack" aria-hidden="true"><div class="mini-card"><b>01</b>Agora</div><div class="mini-card"><b>02</b>Depois</div><div class="mini-card"><b>Ⅱ</b>Pausa</div></div>
-<figcaption class="tiny">Mockup conceitual do guia e das ferramentas previstas.</figcaption></figure>
+<figure class="mockup cover-art" aria-label="Capa ilustrada do guia Descomplicando o Autismo">
+<img class="product-cover" src="./2b4899fb-2771-4cbc-b96e-542cad59f7ef.png" alt="Capa ilustrada do livro Descomplicando o Autismo, com uma mãe abraçando uma criança e as letras OCA." width="1086" height="1448" fetchpriority="high" decoding="async">
+<figcaption class="tiny">Capa ilustrativa do guia digital Descomplicando o Autismo.</figcaption></figure>
 </div>
 </section></div>
 <section class="manifesto"><div class="shell"><span class="eyebrow">Muito além da teoria</span><p>Não é sobre decorar conceitos.<br>É sobre <em>compreender melhor.</em></p><p class="tiny">A hora do banho, a saída para a escola, a hora de dormir e os momentos de descanso merecem orientações que levem em conta as particularidades de cada criança.</p></div></section>
