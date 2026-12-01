@@ -27,12 +27,13 @@ jobs:
           cp index.html oferta.html styles.css "images (4).jpg" _site/
           test -s "_site/images (4).jpg"
           touch _site/.nojekyll
-          for file in _site/index.html _site/oferta.html; do
-            grep -q 'content="header-fix-4"' "$file"
-            grep -q 'id="site-styles"' "$file"
-            grep -q 'class="portal-icon menu-icon"' "$file"
-            grep -q 'class="portal-icon search-icon"' "$file"
-          done
+          grep -q 'content="header-fix-4"' _site/index.html
+          grep -q 'id="site-styles"' _site/index.html
+          grep -q 'class="portal-icon menu-icon"' _site/index.html
+          grep -q 'class="portal-icon search-icon"' _site/index.html
+          grep -q 'href="oferta.html' _site/index.html
+          grep -q 'id="site-styles"' _site/oferta.html
+          grep -Eq 'content="(header-fix-4|sales-editorial-v1)"' _site/oferta.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
