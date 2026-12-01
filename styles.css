@@ -53,3 +53,18 @@
 .portal-brand{min-width:0;align-self:center}
 .portal-wordmark{line-height:1.05}
 @media(max-width:760px){.portal-top,.portal-top .portal-wrap{height:36px}.masthead,.masthead .portal-wrap{height:62px;min-height:62px;max-height:62px}.portal-menu summary,.portal-search summary{height:36px;max-height:36px}.portal-wordmark{font-size:clamp(16px,5vw,20px)}}
+
+/* Build 4: cabeçalho autocontido, sem SVG e sem dimensões intrínsecas. */
+body>.portal-top{height:42px;overflow:hidden;background:#fff}
+body>.portal-top .portal-wrap{height:42px;display:flex;align-items:center;gap:26px;overflow-x:auto;overflow-y:hidden}
+body>.masthead{height:74px!important;min-height:74px!important;max-height:74px!important;background:#c4170c;position:relative;z-index:15}
+body>.masthead>.portal-wrap{height:74px!important;min-height:0!important;max-height:74px!important;display:grid!important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.portal-menu>summary,.portal-search>summary{display:flex!important;align-items:center;gap:12px;min-height:36px;max-height:40px;font:700 13px Arial,sans-serif}
+.portal-icon{display:inline-flex;align-items:center;justify-content:center;width:21px;height:21px;min-width:21px;flex:0 0 21px;position:relative;overflow:visible;line-height:1;font-size:21px;color:#fff}
+.portal-icon.menu-icon::before{content:"";display:block;width:19px;height:2px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
+.portal-icon.search-icon::before{content:"";display:block;position:absolute;width:12px;height:12px;left:1px;top:1px;border:2px solid currentColor;border-radius:50%}
+.portal-icon.search-icon::after{content:"";position:absolute;width:8px;height:2px;left:13px;top:15px;background:currentColor;transform:rotate(45deg);transform-origin:left center}
+.portal-menu:not([open])>.portal-popover,.portal-search:not([open])>.portal-popover{display:none!important}
+.portal-menu[open]>.portal-popover,.portal-search[open]>.portal-popover{display:block;position:absolute;max-height:70vh;overflow:auto}
+.portal-popover [hidden]{display:none!important}
+@media(max-width:760px){body>.portal-top,body>.portal-top .portal-wrap{height:36px;gap:19px}body>.masthead,body>.masthead>.portal-wrap{height:62px!important;min-height:62px!important;max-height:62px!important} .portal-menu>summary,.portal-search>summary{gap:0;padding:0;min-width:36px;justify-content:center}.portal-menu>summary .portal-icon,.portal-search>summary .portal-icon{position:relative;clip:auto;width:21px;height:21px;overflow:visible}.portal-menu>summary .portal-icon,.portal-search>summary .portal-icon{flex:none}.portal-menu>summary .portal-label,.portal-search>summary .portal-label{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}.portal-action{display:none}}
