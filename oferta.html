@@ -6,15 +6,64 @@
 <meta name="robots" content="noindex">
 <title>Descomplicando o Autismo | Autismo na Prática</title>
 <meta name="description" content="Conheça a proposta de guia prático e ferramentas para apoiar crianças autistas no cotidiano.">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
+<style id="critical-portal-header">
+/* Identidade editorial própria: navegação temática e cabeçalho de portal */
+:root{--wine:#c4170c;--wine-dark:#a3130a;--bg:#f6f6f6;--max:1224px}
+.portal-top{background:#fff;border-bottom:1px solid #ededed}
+.portal-top .portal-wrap,.masthead .portal-wrap{max-width:1390px;margin:auto;padding:0 24px}
+.portal-top .portal-wrap{display:flex;align-items:center;min-height:42px;gap:26px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.portal-top .portal-wrap::-webkit-scrollbar{display:none}
+.portal-top a{font-size:16px;font-weight:750;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;flex-shrink:0;padding:11px 0}
+.portal-top a:hover{text-decoration:underline;text-underline-offset:4px}
+.portal-top .link-brand{color:#0669b9}.portal-top .link-family{color:#be2118}.portal-top .link-routine{color:#14944b}.portal-top .link-communication{color:#d66108}.portal-top .link-tools{color:#ca1853}.portal-top .link-guide{color:#ae241b}.portal-top .link-sources{color:#275481}
+.masthead{background:#c4170c;color:white}
+.masthead .portal-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:74px;gap:20px}
+.portal-brand{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none!important;white-space:nowrap}
+.portal-wordmark{font-weight:850;font-size:30px;line-height:1.05;letter-spacing:-1.35px}
+.portal-wordmark small{display:block;font-size:9px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;text-align:center;margin-top:4px}
+.portal-right{display:flex;justify-content:flex-end;align-items:center;gap:9px;min-width:0}
+.portal-menu,.portal-search{position:relative;color:white}
+.portal-menu summary,.portal-search summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.015em;white-space:nowrap;width:max-content;padding:11px 0}
+.portal-menu summary::-webkit-details-marker,.portal-search summary::-webkit-details-marker{display:none}
+.portal-menu summary svg,.portal-search summary svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.portal-search summary{background:#ab140b;padding:10px 14px;border-radius:5px}
+.portal-popover{position:absolute;left:0;top:calc(100% + 10px);z-index:20;width:min(285px,85vw);border:1px solid #e7e7e7;border-radius:6px;background:#fff;color:var(--ink);box-shadow:0 10px 28px #0002;padding:10px}
+.portal-search .portal-popover{left:auto;right:0}
+.portal-popover a{display:block;color:#333;text-decoration:none;font-size:14px;font-weight:600;padding:12px 10px;border-radius:4px}
+.portal-popover a:hover{background:#f6f6f6;color:var(--wine)}
+.portal-popover a[hidden]{display:none}
+.portal-popover label{display:block;font-size:12px;color:#555;font-weight:700;margin:5px 9px 7px}
+.portal-popover input{width:100%;padding:11px;border:1px solid #ccc;border-radius:4px;font:inherit;font-size:14px;margin-bottom:5px}
+.portal-action{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:10px 16px;border-radius:999px;background:#ae160d;font-size:13px;font-weight:800;text-decoration:none!important;white-space:nowrap}
+.portal-action:hover,.portal-search summary:hover{background:#9e1008}
+.portal-disclosure{background:#fff5f3;border-bottom:1px solid #f2d8d3;color:#8c2c23;text-align:center;font-size:11px;line-height:1.45;font-weight:700;letter-spacing:.045em;padding:8px 16px}
+
+@media(max-width:760px){.portal-top .portal-wrap,.masthead .portal-wrap{padding:0 16px;gap:12px}.portal-top a{font-size:13px}.portal-wordmark{font-size:20px}.portal-wordmark small{font-size:7px;letter-spacing:.09em}.portal-action{display:none}.portal-menu summary,.portal-search summary{padding:0;gap:0;background:transparent}.portal-menu summary span,.portal-search summary span{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}.portal-disclosure{font-size:10px}}
+
+/* Compact portal header. Explicit dimensions protect against layout expansion. */
+.portal-top{height:42px;overflow:hidden}
+.portal-top .portal-wrap{height:42px;min-height:0;overflow-x:auto;overflow-y:hidden}
+.masthead{height:74px;min-height:74px;max-height:74px;position:relative;z-index:15;overflow:visible}
+.masthead .portal-wrap{height:74px;min-height:0;max-height:74px;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}
+.portal-menu,.portal-search{margin:0;padding:0;min-width:0;max-height:44px;align-self:center}
+.portal-menu summary,.portal-search summary{height:40px;max-height:40px;padding-top:0;padding-bottom:0}
+.portal-menu summary svg,.portal-search summary svg{width:21px!important;height:21px!important;min-width:21px;max-width:21px;min-height:21px;max-height:21px;flex:none;display:block}
+.portal-menu:not([open])>.portal-popover,.portal-search:not([open])>.portal-popover{display:none!important}
+.portal-popover{top:calc(100% + 10px);max-height:70vh;overflow-y:auto}
+.portal-brand{min-width:0;align-self:center}
+.portal-wordmark{line-height:1.05}
+@media(max-width:760px){.portal-top,.portal-top .portal-wrap{height:36px}.masthead,.masthead .portal-wrap{height:62px;min-height:62px;max-height:62px}.portal-menu summary,.portal-search summary{height:36px;max-height:36px}.portal-wordmark{font-size:clamp(16px,5vw,20px)}}
+
+</style>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <nav class="portal-top" aria-label="Categorias"><div class="portal-wrap"><a class="link-brand" href="index.html">Autismo na Prática</a><a class="link-family" href="index.html#conteudo">família</a><a class="link-routine" href="index.html#situacoes">rotina</a><a class="link-communication" href="index.html#oca">comunicação</a><a class="link-tools" href="index.html#ferramentas">ferramentas</a><a class="link-guide" href="oferta.html">guia prático</a><a class="link-sources" href="index.html#referencias">referências</a></div></nav>
 <header class="masthead"><div class="portal-wrap">
-<details class="portal-menu"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>MENU</span></summary><nav class="portal-popover" aria-label="Menu de navegação"><a href="index.html#conteudo">Família</a><a href="index.html#situacoes">Rotina</a><a href="index.html#oca">Comunicação</a><a href="index.html#ferramentas">Ferramentas</a><a href="oferta.html">Guia prático</a><a href="index.html#referencias">Referências</a></nav></details>
+<details class="portal-menu"><summary><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>MENU</span></summary><nav class="portal-popover" aria-label="Menu de navegação"><a href="index.html#conteudo">Família</a><a href="index.html#situacoes">Rotina</a><a href="index.html#oca">Comunicação</a><a href="index.html#ferramentas">Ferramentas</a><a href="oferta.html">Guia prático</a><a href="index.html#referencias">Referências</a></nav></details>
 <a class="portal-brand" href="index.html" aria-label="Autismo na Prática, início"><span class="portal-wordmark">autismo na prática<small>Educação e cotidiano</small></span></a>
-<div class="portal-right"><details class="portal-search"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>BUSCAR</span></summary><div class="portal-popover"><label for="portal-query">Buscar por assunto</label><input type="search" id="portal-query" placeholder="Ex.: rotina" autocomplete="off"><a href="index.html#conteudo">Família</a><a href="index.html#situacoes">Rotina</a><a href="index.html#oca">Comunicação</a><a href="index.html#ferramentas">Ferramentas</a><a href="oferta.html">Guia prático</a><a href="index.html#referencias">Referências</a><p hidden class="caption" data-no-results>Nenhum assunto encontrado.</p></div></details><a class="portal-action" href="index.html">Ler artigo</a></div>
+<div class="portal-right"><details class="portal-search"><summary><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>BUSCAR</span></summary><div class="portal-popover"><label for="portal-query">Buscar por assunto</label><input type="search" id="portal-query" placeholder="Ex.: rotina" autocomplete="off"><a href="index.html#conteudo">Família</a><a href="index.html#situacoes">Rotina</a><a href="index.html#oca">Comunicação</a><a href="index.html#ferramentas">Ferramentas</a><a href="oferta.html">Guia prático</a><a href="index.html#referencias">Referências</a><p hidden class="caption" data-no-results>Nenhum assunto encontrado.</p></div></details><a class="portal-action" href="index.html">Ler artigo</a></div>
 </div></header>
 <div class="portal-disclosure">CONTEÚDO PUBLICITÁRIO • PROJETO EDUCACIONAL INDEPENDENTE</div>
 <main class="sheet" id="conteudo">
