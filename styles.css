@@ -3,3 +3,39 @@
 @media(max-width:1000px){.sheet{margin:0 auto;border-left:0;border-right:0}.article-top,.offer-head{padding-left:32px;padding-right:32px}.article-grid{padding-left:32px;padding-right:32px;gap:25px;grid-template-columns:minmax(0,1fr) 205px}.offer-grid{padding-left:32px;padding-right:32px}}
 @media(max-width:760px){.wrap{padding:0 17px}.utility .wrap{height:34px;font-size:10px}.utility nav{gap:14px}.utility nav a:first-child{display:none}.masthead .wrap{min-height:63px}.brand-mark{width:35px;height:35px;font-size:18px;border-radius:7px}.brand-text{font-size:22px}.brand-text small{font-size:8px}.header-link{font-size:11px;padding:8px 10px}.subnav .wrap{gap:19px;min-height:42px;font-size:12px}.article-top,.offer-head{padding:28px 19px 0}.crumb{margin-bottom:16px}.article-top h1{font-size:clamp(31px,8vw,44px);letter-spacing:-.04em}.deck{font-size:18px;margin-bottom:15px}.byline{padding:14px 0 18px}.article-grid{display:block;padding:20px 19px 35px}.sidebar{display:none}.prose{font-size:18px;line-height:1.72}.prose h2{font-size:27px;margin:35px 0 15px}.pullquote{font-size:20px;padding:15px 18px}.example,.tool-preview,.callout,.cta-panel{padding:18px}.step{padding:15px;grid-template-columns:39px 1fr;gap:12px}.step-letter{width:39px;height:39px;font-size:22px}.visual-card{min-height:106px;font-size:12px}.visual-card svg{width:38px;height:38px}.cta-panel h2{font-size:27px}.cta-panel .button{width:100%}.offer-head{padding-bottom:24px}.offer-grid{display:flex;flex-direction:column;padding:23px 19px 35px;gap:25px}.offer-card{position:static;width:100%;order:-1}.cover{padding:16px}.footer .wrap{display:block}.footer a{display:inline-block;margin-top:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Identidade editorial própria: navegação temática e cabeçalho de portal */
+:root{--wine:#c4170c;--wine-dark:#a3130a;--bg:#f6f6f6;--max:1224px}
+.portal-top{background:#fff;border-bottom:1px solid #ededed}
+.portal-top .portal-wrap,.masthead .portal-wrap{max-width:1390px;margin:auto;padding:0 24px}
+.portal-top .portal-wrap{display:flex;align-items:center;min-height:42px;gap:26px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.portal-top .portal-wrap::-webkit-scrollbar{display:none}
+.portal-top a{font-size:16px;font-weight:750;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;flex-shrink:0;padding:11px 0}
+.portal-top a:hover{text-decoration:underline;text-underline-offset:4px}
+.portal-top .link-brand{color:#0669b9}.portal-top .link-family{color:#be2118}.portal-top .link-routine{color:#14944b}.portal-top .link-communication{color:#d66108}.portal-top .link-tools{color:#ca1853}.portal-top .link-guide{color:#ae241b}.portal-top .link-sources{color:#275481}
+.masthead{background:#c4170c;color:white}
+.masthead .portal-wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;min-height:74px;gap:20px}
+.portal-brand{display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none!important;white-space:nowrap}
+.portal-wordmark{font-weight:850;font-size:30px;line-height:1.05;letter-spacing:-1.35px}
+.portal-wordmark small{display:block;font-size:9px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;text-align:center;margin-top:4px}
+.portal-right{display:flex;justify-content:flex-end;align-items:center;gap:9px;min-width:0}
+.portal-menu,.portal-search{position:relative;color:white}
+.portal-menu summary,.portal-search summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.015em;white-space:nowrap;width:max-content;padding:11px 0}
+.portal-menu summary::-webkit-details-marker,.portal-search summary::-webkit-details-marker{display:none}
+.portal-menu summary svg,.portal-search summary svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.portal-search summary{background:#ab140b;padding:10px 14px;border-radius:5px}
+.portal-popover{position:absolute;left:0;top:calc(100% + 10px);z-index:20;width:min(285px,85vw);border:1px solid #e7e7e7;border-radius:6px;background:#fff;color:var(--ink);box-shadow:0 10px 28px #0002;padding:10px}
+.portal-search .portal-popover{left:auto;right:0}
+.portal-popover a{display:block;color:#333;text-decoration:none;font-size:14px;font-weight:600;padding:12px 10px;border-radius:4px}
+.portal-popover a:hover{background:#f6f6f6;color:var(--wine)}
+.portal-popover a[hidden]{display:none}
+.portal-popover label{display:block;font-size:12px;color:#555;font-weight:700;margin:5px 9px 7px}
+.portal-popover input{width:100%;padding:11px;border:1px solid #ccc;border-radius:4px;font:inherit;font-size:14px;margin-bottom:5px}
+.portal-action{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:10px 16px;border-radius:999px;background:#ae160d;font-size:13px;font-weight:800;text-decoration:none!important;white-space:nowrap}
+.portal-action:hover,.portal-search summary:hover{background:#9e1008}
+.portal-disclosure{background:#fff5f3;border-bottom:1px solid #f2d8d3;color:#8c2c23;text-align:center;font-size:11px;line-height:1.45;font-weight:700;letter-spacing:.045em;padding:8px 16px}
+.subnav{background:#fff}.subnav .wrap{min-height:44px}
+.sheet{background:#fff;border:0;margin:32px auto 42px}
+.article-top{padding-top:36px}.article-top h1{font-size:clamp(34px,4.2vw,56px)}
+@media(max-width:1000px){.portal-top .portal-wrap,.masthead .portal-wrap{padding-left:22px;padding-right:22px}.portal-top .portal-wrap{gap:21px}.portal-wordmark{font-size:26px}.portal-action{padding:9px 12px}.portal-search summary{padding:10px}.sheet{margin:0 auto}}
+@media(max-width:760px){.portal-top .portal-wrap,.masthead .portal-wrap{padding-left:16px;padding-right:16px}.portal-top .portal-wrap{min-height:36px;gap:19px}.portal-top a{font-size:13px;padding:9px 0}.masthead .portal-wrap{min-height:64px;grid-template-columns:1fr auto 1fr;gap:8px}.portal-wordmark{font-size:20px;letter-spacing:-.65px}.portal-wordmark small{font-size:7px;letter-spacing:.09em}.portal-menu summary,.portal-search summary{gap:6px;padding:8px 0}.portal-search summary{padding:8px;background:transparent}.portal-menu summary span,.portal-search summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}.portal-menu summary svg,.portal-search summary svg{width:23px;height:23px}.portal-action{display:none}.portal-disclosure{font-size:10px;padding:7px 12px}.article-top{padding-top:24px}.article-top h1{font-size:clamp(31px,8vw,44px)}}
